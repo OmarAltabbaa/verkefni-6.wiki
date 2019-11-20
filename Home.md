@@ -24,6 +24,12 @@
 
 1.
 
+5.6:
+
+1. Þetta stykki heldur orkunni inni og mótorinn tekur orku úr honum ,Til þess að taka ekki of mikla orku.
+
+2. Vegna þess að þetta tæki er gert breytir hreyfing hrings í beinni línu , Og af því að það PWM virkar aðeins við þetta númer.
+
 
 5.7:
 
