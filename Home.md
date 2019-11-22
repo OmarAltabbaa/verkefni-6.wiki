@@ -1,5 +1,7 @@
 5.1:
 
+[kóði](https://github.com/OmarAltabbaa/verkefni-6/blob/master/Pushbutton.ion)
+
 1. Ef við myndum tengja viðnám fyrir hnappinn í 5V í staðinn fyrir jörð (GND) Ljósið mun ekki loga.
 
 2. þarf pinni 2 að vera tengdur við jörð þvi að sem gerir kleift að tengja pinna 2 við 5V afl, án viðnáms.
