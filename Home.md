@@ -8,11 +8,15 @@
 
 5.2:
 
+[kóði](https://github.com/OmarAltabbaa/verkefni-6/blob/master/potentiometer.ion)
+
 1. Þessir sérstöku hliðstæðum prjónar eru tengdir við hliðstæða Arduino við stafræna umbreytingu (ADC), sem umbreytir mótteknu hliðstæðum merki milli 0V og 5V í fjölda talna frá 0-1023 (núll telja sem gildi).
 
 2. Ljósið styrkist ekki eða minnkar smám saman. Annaðhvort skín galla þegar það slokknaði.
 
 5.3:
+
+[kóði](https://github.com/OmarAltabbaa/verkefni-6/blob/master/Monitor.ion)
 
 1. Stillir gagnahraðann í bitum á sekúndu (baud) fyrir gagnaflutning.Þetta þýðir að ef við breytum tölunni breytist hraðinn
 
