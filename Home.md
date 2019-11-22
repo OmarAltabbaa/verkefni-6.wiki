@@ -22,7 +22,9 @@
 
 5.5:
 
-1.
+1. [kóði](https://github.com/OmarAltabbaa/verkefni-6/blob/master/sonic.ino)
+
+2. pinna: númer Arduino pinna sem þú vilt lesa púlsinn á. Leyfðar gagnategundir: millim.gildi: gerð púls til að lesa: annað hvort HÆG eða LÁG. Leyfðar gagnategundir: millim.tími (valfrjálst): fjöldi smásjána sem bíða eftir að púlsinn byrjar; sjálfgefið er ein sekúndu. Leyfðar gagnategundir: óundirritað langt.
 
 5.6:
 
