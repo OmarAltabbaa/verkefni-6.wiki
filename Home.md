@@ -6,11 +6,13 @@
 
 2. þarf pinni 2 að vera tengdur við jörð þvi að sem gerir kleift að tengja pinna 2 við 5V afl, án viðnáms.
 
-3.
+3. [![ Pushbutton](http://img.youtube.com/vi/alg1BdagySE/0.jpg)](http://www.youtube.com/watch?v=alg1BdagySE)
 
 5.2:
 
 [kóði](https://github.com/OmarAltabbaa/verkefni-6/blob/master/potentiometer.ion)
+
+[![ Pushbutton](http://img.youtube.com/vi/manHT7VXU1o/0.jpg)](http://www.youtube.com/watch?v=manHT7VXU1o)
 
 1. Þessir sérstöku hliðstæðum prjónar eru tengdir við hliðstæða Arduino við stafræna umbreytingu (ADC), sem umbreytir mótteknu hliðstæðum merki milli 0V og 5V í fjölda talna frá 0-1023 (núll telja sem gildi).
 
@@ -29,6 +31,8 @@
 5.5:
 
 1. [kóði](https://github.com/OmarAltabbaa/verkefni-6/blob/master/sonic.ino)
+
+[![Ultrasonic Distance Sensor](http://img.youtube.com/vi/JPe8LZ28ssc/0.jpg)](http://www.youtube.com/watch?v=JPe8LZ28ssc)
 
 2. pinna: númer Arduino pinna sem þú vilt lesa púlsinn á. Leyfðar gagnategundir: millim.gildi: gerð púls til að lesa: annað hvort HÆG eða LÁG. Leyfðar gagnategundir: millim.tími (valfrjálst): fjöldi smásjána sem bíða eftir að púlsinn byrjar; sjálfgefið er ein sekúndu. Leyfðar gagnategundir: óundirritað langt.
 
